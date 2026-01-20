@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hungry Birds</title>
+<style>
+    /* General Styling */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background:url(food1.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+         background-position: center;
+    }
+    
+    /* Header Styling */
+    header {
+        background-color: #ff6347;
+        padding: 15px 0;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    /* Logo Styling */
+    .logo img {
+        border-radius: 20px;
+        height: 70px;
+        width: 70px;
+    }
+
+    /* Title Styling */
+    h2 {
+        color: white;
+        font-style: italic;
+        margin: 0;
+        font-size: 28px;
+    }
+
+    /* Navigation Menu */
+    nav {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-list {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-list li {
+        margin-right: 20px;
+    }
+
+    .nav-list li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    .nav-list li a:hover {
+        text-decoration: underline;
+    }
+
+    /* Search Bar */
+    .search {
+        display: flex;
+        align-items: center;
+    }
+
+    .search input {
+        padding: 8px;
+        font-size: 16px;
+        border: none;
+        border-radius: 4px;
+        margin-right: 10px;
+    }
+
+    .search button {
+        padding: 8px 16px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .search button:hover {
+        background-color: #333;
+    }
+
+    /* Cover Section */
+    .cover {
+        background-image: url('cover-image.jpg'); /* Replace with actual image URL */
+        background-size: cover;
+        background-position: center;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+
+    .cover-section h1 {
+        font-size: 48px;
+        font-weight: bold;
+        line-height: 1.2;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    }
+</style>
+</head>
+<body >
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="food3.jpeg" alt="Hungry Birds Logo">
+            </div>
+            <h2><i>HUNGRY BIRDS!!!...</i></h2>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="menu1.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <form action="#" class="search">
+                    <input type="text" placeholder="Search...">
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Cover Section -->
+    <div class="cover">
+        <div class="cover-section">
+            <h1>Healthy Eating is a way of<br> Healthy Living</h1>
+        </div>
+    </div>
+</body>
+</html>

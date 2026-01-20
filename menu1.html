@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food ITEMS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+        header {
+            text-align: center;
+            background-color: #0bf58ce3;
+            padding: 20px;
+        }
+        header h1 {
+            color: rgb(247, 246, 246);
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        nav li {
+            width: 45%;  /* Adjust to ensure two items per row */
+            margin: 10px;
+            text-align: center;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 10px;
+        }
+        nav img {
+            width: 200px; /* Set fixed width */
+            height: 150px; /* Set fixed height */
+            object-fit: cover; /* Ensure image is cropped to fit the dimensions */
+        }
+        h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        span {
+            color: #ff6347;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #ff6347;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav li {
+                width: 90%; /* On smaller screens, each item takes full width */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><em>Indian Foods</em></h1>
+        <button onclick="window.location.href='home1.html'">Home</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li>
+                <img src="butterchicken.jpeg" alt="Butter Chicken">
+                <h3>Butter Chicken</h3>
+                <span>Rs.100</span><br>
+                <button onclick="window.location.href='order.html'">Order now</button>
+            </li>
+            <li>
+                <img src="Chicken-Biryani.jpg" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <span>Rs.200</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="chickenlolypop.jpg" alt="Chicken Lollipop">
+                <h3>Chicken Lollipop</h3>
+                <span>Rs.100</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="thandooriwala.jpeg" alt="Tandoori Chicken">
+                <h3>Tandoori Chicken</h3>
+                <span>Rs.350</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="dosa.jpeg" alt="Dosa">
+                <h3>Dosa</h3>
+                <span>Rs.50</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="vada.jpg" alt="Vada">
+                <h3>Vada</h3>
+                <span>Rs.50</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="pani  puri.jpeg" alt="pani puri">
+                <h3>pani puri</h3>
+                <span>Rs.50</span><br>
+                <button>Order now</button>
+            </li>
+            <li>
+                <img src="rasmalai.jpeg" alt="rasmalai">
+                <h3>rasmalai</h3>
+                <span>Rs.70</span><br>
+                <button>Order now</button>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>
